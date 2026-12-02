@@ -1,0 +1,54 @@
+{
+  "shirt": {
+    "S": {
+      "chest_min": 65.0,
+      "chest_max": 93.9,
+      "chest_breadth_min": 20.0,
+      "chest_breadth_max": 30.5,
+      "waist_min": 50.0,
+      "waist_max": 78.9,
+      "label": "Small (S)",
+      "fit_notes": "Slim to tailored fit for chest 65–93 cm"
+    },
+    "M": {
+      "chest_min": 94.0,
+      "chest_max": 101.9,
+      "chest_breadth_min": 30.6,
+      "chest_breadth_max": 33.0,
+      "waist_min": 79.0,
+      "waist_max": 86.9,
+      "label": "Medium (M)",
+      "fit_notes": "Standard regular fit for chest 94–101 cm"
+    },
+    "L": {
+      "chest_min": 102.0,
+      "chest_max": 109.9,
+      "chest_breadth_min": 33.1,
+      "chest_breadth_max": 35.5,
+      "waist_min": 87.0,
+      "waist_max": 94.9,
+      "label": "Large (L)",
+      "fit_notes": "Comfortable fit for chest 102–109 cm"
+    },
+    "XL": {
+      "chest_min": 110.0,
+      "chest_max": 118.9,
+      "chest_breadth_min": 35.6,
+      "chest_breadth_max": 38.5,
+      "waist_min": 95.0,
+      "waist_max": 104.9,
+      "label": "Extra Large (XL)",
+      "fit_notes": "Relaxed roomier fit for chest 110–118 cm"
+    },
+    "XXL": {
+      "chest_min": 119.0,
+      "chest_max": 140.0,
+      "chest_breadth_min": 38.6,
+      "chest_breadth_max": 48.0,
+      "waist_min": 105.0,
+      "waist_max": 125.0,
+      "label": "Double Extra Large (XXL)",
+      "fit_notes": "Broad fit for chest 119–140 cm"
+    }
+  }
+}

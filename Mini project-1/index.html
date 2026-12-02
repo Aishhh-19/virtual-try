@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrueFit — Real Sensor Body Measurement & AI Virtual Try-On</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#top" class="brand"><span class="brand-mark"></span>TrueFit</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#hardware-scan">Sensor Measurement</a>
+      <a href="#size-recommendation">Size Recommendation</a>
+      <a href="#virtual-tryon">AI Virtual Try-On</a>
+    </div>
+    <a href="#hardware-scan" class="nav-cta">Connect Sensor</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow" style="margin-bottom:12px;">Physical Hardware + Generative AI</p>
+        <h1>Real body measurements meet <em>AI Virtual Try-On.</em></h1>
+        <p style="color:var(--mist); margin:18px 0 28px; max-width:480px; font-size:1.05rem;">
+          Get accurate clothing sizes calculated strictly from live <strong>DFRobot SEN0628 8×8 ToF LiDAR</strong> depth readings, and see outfits naturally fitted to your body.
+        </p>
+        <div class="hero-actions" style="display:flex; gap:14px; flex-wrap:wrap;">
+          <a href="#hardware-scan" class="btn btn-solid">Start Hardware Measurement →</a>
+          <a href="#virtual-tryon" class="btn btn-line">Virtual Try-On</a>
+        </div>
+      </div>
+
+      <div class="mirror reveal">
+        <div class="mirror-top"><span><span class="mirror-dot"></span>SEN0628 8×8 ToF HUD</span></div>
+        <div class="mirror-stage">
+          <div class="scan-sweep"></div>
+          <svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="96" x2="280" y2="96" class="hud-line"/>
+            <line x1="20" y1="150" x2="280" y2="150" class="hud-line"/>
+            <line x1="20" y1="192" x2="280" y2="192" class="hud-line"/>
+            <line x1="20" y1="228" x2="280" y2="228" class="hud-line"/>
+
+            <circle cx="150" cy="58" r="26" class="silhouette"/>
+            <path class="silhouette" d="M126,90 C112,92 100,110 96,140 C93,165 96,185 104,200
+              L92,205 L84,270 L98,274 L112,214
+              C108,220 106,230 108,238 L112,268
+              L118,388 L138,388 L142,240
+              L158,240 L162,388 L182,388 L188,268
+              L192,238 C194,230 192,220 188,214
+              L202,274 L216,270 L208,205 L196,200
+              C204,185 207,165 204,140 C200,110 188,92 174,90
+              C168,100 160,105 150,105 C140,105 132,100 126,90 Z"/>
+
+            <text x="24" y="90" class="hud-label">SHOULDER BREADTH</text>
+            <text x="24" y="144" class="hud-label">CHEST BREADTH</text>
+            <text x="24" y="186" class="hud-label">WAIST BREADTH</text>
+            <text x="24" y="222" class="hud-label">DISTANCE</text>
+
+            <text x="220" y="90" class="hud-value" id="hudShoulder">-- cm</text>
+            <text x="220" y="144" class="hud-value" id="hudChest">-- cm</text>
+            <text x="220" y="186" class="hud-value" id="hudWaist">-- cm</text>
+            <text x="220" y="222" class="hud-value" id="hudDist">-- cm</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 1: REAL HARDWARE BODY MEASUREMENT & SIZING -->
+  <section id="hardware-scan" class="demo" style="padding-top:60px;">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow">Physical Sensor Hardware</p>
+        <h2>Real SEN0628 8×8 ToF Body Measurement</h2>
+        <p>Direct distance measurements are streamed from your physical DFRobot SEN0628 sensor over ESP32 USB Serial or Wi-Fi. No dummy or mock data.</p>
+      </div>
+
+      <!-- SENSOR HARDWARE PANEL -->
+      <div class="sensor-panel reveal">
+        <!-- Status Bar -->
+        <div class="sensor-status-bar">
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="sensor-badge" id="sensorConnectionBadge">
+              <span class="sensor-dot"></span>
+              <span id="sensorStatusText">Checking hardware…</span>
+            </div>
+            <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--mist);" id="sensorAgeText"></span>
+          </div>
+
+          <div class="sensor-controls-row">
+            <select id="comPortSelect" class="sensor-select">
+              <option value="">Detecting COM ports…</option>
+            </select>
+            <button type="button" class="btn btn-line" id="refreshPortsBtn" style="padding:8px 14px; font-size:0.8rem;">Refresh Ports</button>
+            <button type="button" class="btn btn-solid" id="connectSerialBtn" style="padding:8px 16px; font-size:0.8rem;">Connect USB Serial</button>
+            <button type="button" class="btn btn-line" id="disconnectSerialBtn" style="padding:8px 14px; font-size:0.8rem; display:none;">Disconnect</button>
+          </div>
+        </div>
+
+        <!-- Grid Visualizer & Instructions -->
+        <div class="sensor-grid-container">
+          <div class="matrix-canvas-wrapper">
+            <p style="font-family:var(--font-mono); font-size:0.72rem; color:var(--mist); margin-bottom:8px; text-transform:uppercase;">
+              Live 8×8 ToF Depth Map (mm)
+            </p>
+            <canvas id="matrixCanvas" width="250" height="250"></canvas>
+            <div class="matrix-legend">
+              <span style="color:#7DE0C7;">■ Near (Torso 80-130cm)</span>
+              <span style="color:#3B2D60;">■ Far / Background</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 style="font-size:1.2rem; margin-bottom:10px;">Scanning Procedure & Positioning</h3>
+            <ul style="color:var(--mist); font-size:0.9rem; margin-left:18px; line-height:1.7;">
+              <li><strong>Placement:</strong> Mount the SEN0628 sensor at chest height (~1.0m to 1.1m from the floor) on a stable surface facing the room.</li>
+              <li><strong>Distance:</strong> Stand between <strong>0.8m and 1.2m</strong> (80 cm – 120 cm) directly in front of the sensor.</li>
+              <li><strong>Posture:</strong> Stand upright with arms slightly away from the torso so the 8×8 lateral rays can clearly distinguish your body outline.</li>
+              <li><strong>Background:</strong> Ensure the wall behind you is at least 1.8 meters away to provide clear depth separation.</li>
+            </ul>
+
+            <div style="display:flex; gap:12px; margin-top:22px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-solid" id="measureSensorBtn">
+                Capture Sensor Measurement →
+              </button>
+              <button type="button" class="btn btn-line" id="profileScanBtn">
+                + Capture Profile (Side Scan)
+              </button>
+            </div>
+            <p id="profileScanStatus" style="font-family:var(--font-mono); font-size:0.75rem; color:var(--teal); margin-top:8px; display:none;">
+              ✓ Side profile scan captured. Dual-orthogonal Ramanujan calculation active.
+            </p>
+          </div>
+        </div>
+
+        <!-- Sensor Error Banner -->
+        <div id="sensorErrorBanner" class="alert-banner" style="display:none;">
+          <span style="font-size:1.2rem;">⚠️</span>
+          <span id="sensorErrorMessage">Sensor reading unavailable.</span>
+        </div>
+
+        <!-- Measurements Breakdown Grid -->
+        <div class="measurements-grid" id="measurementsGrid" style="display:none;">
+          <!-- Card 1: Measured Physical Dimensions -->
+          <div class="measure-card">
+            <span class="badge-measured">Physical Sensor Measured</span>
+            <p style="font-size:0.8rem; color:var(--mist); margin-bottom:14px;">Direct lateral breadth and depth resolved from SEN0628 8×8 ToF rays:</p>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Subject Distance</span>
+              <span class="measure-stat-val" id="statDistance">-- cm</span>
+            </div>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Chest Breadth (Transverse)</span>
+              <span class="measure-stat-val" id="statChestBreadth">-- cm</span>
+            </div>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Waist Breadth (Transverse)</span>
+              <span class="measure-stat-val" id="statWaistBreadth">-- cm</span>
+            </div>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Shoulder Breadth</span>
+              <span class="measure-stat-val" id="statShoulderBreadth">-- cm</span>
+            </div>
+            <div class="measure-stat" id="statProfileRow" style="display:none;">
+              <span class="measure-stat-label">Side Profile Depth (AP)</span>
+              <span class="measure-stat-val" id="statProfileDepth">-- cm</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Estimated Circumferences -->
+          <div class="measure-card">
+            <span class="badge-estimated">Anthropometric Estimated</span>
+            <p style="font-size:0.8rem; color:var(--mist); margin-bottom:14px;" id="statMethodText">
+              Derived via Ramanujan's elliptical model from real transverse measurements:
+            </p>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Chest Circumference</span>
+              <span class="measure-stat-val" id="statChestCirc">-- cm</span>
+            </div>
+            <div class="measure-stat">
+              <span class="measure-stat-label">Waist Circumference</span>
+              <span class="measure-stat-val" id="statWaistCirc">-- cm</span>
+            </div>
+            <p style="font-size:0.75rem; color:var(--mist); margin-top:12px; line-height:1.5;" id="statExplanationText">
+              Circumference calculated mathematically using the transverse breadth from the physical ToF sensor and ISO 7250 cross-sectional elliptical geometry.
+            </p>
+          </div>
+        </div>
+
+        <!-- Size Recommendation Trigger & Card -->
+        <div id="size-recommendation" style="margin-top:28px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+            <div>
+              <p class="eyebrow" style="margin-bottom:6px;">Step 2 — Clothing Sizing</p>
+              <h3>Calculate Clothing Size (S, M, L, XL, XXL)</h3>
+            </div>
+            <button type="button" class="btn btn-solid" id="recommendSizeBtn" disabled>
+              Calculate Recommended Size →
+            </button>
+          </div>
+
+          <!-- Recommendation Result Card -->
+          <div id="recommendationResultBox" class="recommendation-banner" style="display:none;">
+            <div class="size-pill-xl" id="recSizePill">M</div>
+            <div style="flex:1;">
+              <div style="display:flex; align-items:center; gap:10px; margin-bottom:6px;">
+                <span class="eyebrow" style="color:var(--teal);">Recommended Size</span>
+                <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--mist);" id="recConfidence">Confidence 94%</span>
+              </div>
+              <h4 style="font-family:var(--font-display); font-size:1.4rem; margin-bottom:8px;" id="recSizeLabel">Medium (M)</h4>
+              <p style="font-size:0.9rem; color:var(--white); line-height:1.6;" id="recReasonText">Reasoning details will appear here.</p>
+              <p style="font-family:var(--font-mono); font-size:0.75rem; color:var(--mist); margin-top:8px;" id="recFitNotes"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: AI VIRTUAL TRY-ON -->
+  <section id="virtual-tryon" class="demo" style="padding-top:60px; border-top:1px solid var(--line);">
+    <div class="wrap" style="max-width:1420px;">
+      <div class="section-head reveal">
+        <p class="eyebrow">Virtual Fitting Room</p>
+        <h2>AI-Powered Virtual Clothing Try-On</h2>
+        <p>Capture or upload your photo, select or upload any dress, and see the garment realistically fitted to your body posture and silhouette.</p>
+      </div>
+
+      <!-- TWO COLUMN: PERSON PHOTO + EXPANDED BROADER CATALOGUE -->
+      <div class="tryon-layout-grid reveal" style="display:grid; grid-template-columns: minmax(280px, 0.8fr) minmax(520px, 1.7fr); gap:30px; margin-bottom:36px;">
+        
+        <!-- COLUMN 1: PERSON PHOTO CAPTURE / UPLOAD -->
+        <div class="sensor-panel">
+          <div class="scan-capture-head" style="margin-bottom:16px;">
+            <div>
+              <p class="eyebrow" style="margin-bottom:6px;">Person Photo</p>
+              <h3>Capture or Upload Subject</h3>
+            </div>
+            <span class="scan-status" id="scanStatus">Camera off</span>
+          </div>
+
+          <div class="scan-viewport" id="scanViewport" style="height:400px;">
+            <video id="scanVideo" autoplay playsinline muted></video>
+            <img id="scanPhoto" alt="Captured scan photo">
+            <div class="scan-sweep-cam" id="scanSweepCam"></div>
+            <p class="scan-placeholder" id="scanPlaceholder">Camera preview or uploaded photo</p>
+          </div>
+
+          <div class="scan-controls" style="margin-top:16px;">
+            <button type="button" class="btn btn-solid" id="startCameraBtn">Start Camera →</button>
+            <button type="button" class="btn btn-line" id="captureBtn" disabled>Capture</button>
+            <button type="button" class="btn btn-line" id="retakeBtn" style="display:none;">Retake</button>
+            <button type="button" class="btn btn-line" id="uploadBtn">Upload Photo</button>
+            <input type="file" id="uploadInput" accept="image/*" style="display:none;">
+          </div>
+          <canvas id="scanCanvas" style="display:none;"></canvas>
+        </div>
+
+        <!-- COLUMN 2: DRESS SELECTION & BROADER CATALOGUE -->
+        <div class="sensor-panel">
+          <div class="scan-capture-head" style="margin-bottom:16px;">
+            <div>
+              <p class="eyebrow" style="margin-bottom:6px;">Dress Selection</p>
+              <h3>Choose or Upload Dress</h3>
+            </div>
+          </div>
+
+          <div class="tab-nav">
+            <button type="button" class="tab-btn active" id="tabCatalogBtn">Catalog Dresses</button>
+            <button type="button" class="tab-btn" id="tabCustomBtn">Upload Custom Dress</button>
+          </div>
+
+          <!-- Tab Content 1: Catalog -->
+          <div id="catalogTabContent">
+            <!-- Collection Gender Selector -->
+            <div class="collection-toggle" style="display:flex; gap:8px; margin-bottom:14px; background:rgba(255,255,255,0.03); padding:4px; border-radius:10px; border:1px solid var(--panel-line);">
+              <button type="button" class="collection-btn active" id="btnGirlsCollection" onclick="switchCollection('girls')" style="flex:1; padding:10px 14px; border-radius:8px; border:none; background:var(--teal); color:#0c0914; font-weight:700; font-size:0.88rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; transition:all 0.2s ease;">
+                <span>👗</span> Girls' Collection
+              </button>
+              <button type="button" class="collection-btn" id="btnBoysCollection" onclick="switchCollection('boys')" style="flex:1; padding:10px 14px; border-radius:8px; border:none; background:transparent; color:var(--mist); font-weight:600; font-size:0.88rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:8px; transition:all 0.2s ease;">
+                <span>👔</span> Boys' Collection
+              </button>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div id="categoryPillBar" style="display:flex; gap:8px; margin-bottom:14px; overflow-x:auto; padding-bottom:6px;">
+              <!-- Populated dynamically via JS -->
+            </div>
+
+            <!-- Organized Garments Container -->
+            <div id="garmentCards" style="max-height:650px; overflow-y:auto; padding-right:8px;">
+              <!-- Populated dynamically via JS -->
+            </div>
+          </div>
+
+          <!-- Tab Content 2: Custom Dress Upload -->
+          <div id="customTabContent" style="display:none;">
+            <div style="border:2px dashed var(--panel-line); border-radius:12px; padding:28px 16px; text-align:center;">
+              <img id="customDressPreview" style="max-height:180px; margin:0 auto 14px; border-radius:8px; display:none;">
+              <p style="color:var(--mist); font-size:0.85rem; margin-bottom:14px;" id="customDressPlaceholder">
+                Upload a clear image of a dress, shirt, or garment on a plain background.
+              </p>
+              <button type="button" class="btn btn-line" id="uploadCustomDressBtn">Choose Dress Image</button>
+              <input type="file" id="customDressInput" accept="image/*" style="display:none;">
+            </div>
+          </div>
+
+          <!-- Active Outfit Preview & Matching Bottom Selector -->
+          <div id="activeOutfitPreviewBox" style="margin-top:18px; display:none;"></div>
+
+          <div style="margin-top:16px;">
+            <button type="button" class="btn btn-solid" id="runTryonActionBtn" style="width:100%;" disabled>
+              Run AI Virtual Try-On →
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRY-ON RESULT VIEWER -->
+      <div id="tryonResultBox" class="sensor-panel reveal" style="display:none;">
+        <div class="section-head" style="margin-bottom:24px;">
+          <p class="eyebrow">Virtual Try-On Result</p>
+          <h2>Naturally Fitted Try-On View</h2>
+          <p>The garment is realistically warped and aligned with your body contours and posture.</p>
+        </div>
+
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:24px;">
+          <div>
+            <p class="eyebrow" style="margin-bottom:10px;">Original Photo</p>
+            <img id="originalPhotoView" style="width:100%; border-radius:14px; border:1px solid var(--panel-line);">
+          </div>
+          <div>
+            <p class="eyebrow" style="margin-bottom:10px; color:var(--teal);">AI Virtual Try-On Result</p>
+            <img id="tryonResultView" style="width:100%; border-radius:14px; border:1px solid var(--teal);">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>TrueFit App © 2026 – AI Virtual Try-On & DFRobot SEN0628 8×8 ToF Hardware Measurement</span>
+    <span>ESP32 + DFRobot SEN0628 LiDAR</span>
+  </div>
+</footer>
+
+<script src="script.js?v=3"></script>
+</body>
+</html>

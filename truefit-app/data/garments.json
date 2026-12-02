@@ -1,0 +1,1927 @@
+[
+  {
+    "id": 1,
+    "name": "Chic White Wide-Leg Palazzo Pants",
+    "image": "/static/garments/girls_bottom_white_wide_leg.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "white",
+    "style": "chic"
+  },
+  {
+    "id": 2,
+    "name": "Ruffled Chiffon Flowy Maxi Skirt",
+    "image": "/static/garments/girls_bottom_black_maxi_skirt.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "black",
+    "style": "vintage"
+  },
+  {
+    "id": 3,
+    "name": "Tailored Black Wide-Leg Trousers",
+    "image": "/static/garments/girls_bottom_black_wide_leg.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "black",
+    "style": "chic"
+  },
+  {
+    "id": 4,
+    "name": "High-Waist Black Flared Bootcut Jeans",
+    "image": "/static/garments/girls_bottom_black_flare_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "black",
+    "style": "casual"
+  },
+  {
+    "id": 5,
+    "name": "Light Wash Wide-Leg Denim Jeans",
+    "image": "/static/garments/girls_bottom_light_blue_wide_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "light blue",
+    "style": "casual"
+  },
+  {
+    "id": 6,
+    "name": "Classic Mid-Blue Straight Leg Jeans",
+    "image": "/static/garments/girls_bottom_classic_blue_straight_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "blue",
+    "style": "casual"
+  },
+  {
+    "id": 7,
+    "name": "Black Streetwear Multi-Pocket Cargo Pants",
+    "image": "/static/garments/girls_bottom_black_cargo_pants.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "black",
+    "style": "streetwear"
+  },
+  {
+    "id": 8,
+    "name": "Khaki Beige Utility Cargo Trousers",
+    "image": "/static/garments/girls_bottom_khaki_cargo_pants.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "khaki",
+    "style": "casual"
+  },
+  {
+    "id": 9,
+    "name": "Pastel Pink Wide-Leg Pleated Pants",
+    "image": "/static/garments/girls_bottom_pink_wide_pleated_pants.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "pink",
+    "style": "chic"
+  },
+  {
+    "id": 10,
+    "name": "Boho Brown Tiered Ruffled Maxi Skirt",
+    "image": "/static/garments/girls_bottom_brown_tiered_skirt.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "brown",
+    "style": "vintage"
+  },
+  {
+    "id": 11,
+    "name": "Butterfly Embroidered Wide-Leg Jeans",
+    "image": "/static/garments/girls_bottom_butterfly_blue_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "blue",
+    "style": "casual"
+  },
+  {
+    "id": 12,
+    "name": "Deep Purple Tiered Flowy Maxi Skirt",
+    "image": "/static/garments/girls_bottom_purple_ruffled_skirt.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "purple",
+    "style": "chic"
+  },
+  {
+    "id": 13,
+    "name": "Relaxed Fit Beige Cotton Cargo Pants",
+    "image": "/static/garments/boys_bottom_beige_cargo.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "beige",
+    "style": "casual"
+  },
+  {
+    "id": 14,
+    "name": "Charcoal Grey Hollister Cargo Pants",
+    "image": "/static/garments/boys_bottom_grey_cargo.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "grey",
+    "style": "streetwear"
+  },
+  {
+    "id": 15,
+    "name": "Off-White Cream Straight Casual Jeans",
+    "image": "/static/garments/boys_bottom_cream_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "cream",
+    "style": "chic"
+  },
+  {
+    "id": 16,
+    "name": "Light Wash Relaxed Straight Denim Jeans",
+    "image": "/static/garments/boys_bottom_light_blue_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "light blue",
+    "style": "casual"
+  },
+  {
+    "id": 17,
+    "name": "Retro Urban Brown Wide-Leg Pants",
+    "image": "/static/garments/boys_bottom_brown_wide_leg.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "brown",
+    "style": "retro"
+  },
+  {
+    "id": 18,
+    "name": "Vintage Charcoal Washed Denim Jeans",
+    "image": "/static/garments/boys_bottom_grey_wash_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Bottoms",
+    "type": "bottom",
+    "color": "grey",
+    "style": "streetwear"
+  },
+  {
+    "id": 19,
+    "name": "Burnt Orange & Chocolate Brown Silk Saree",
+    "image": "/static/garments/girls_saree_burnt_orange.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "orange",
+    "style": "ethnic"
+  },
+  {
+    "id": 20,
+    "name": "Classic Black & Red Border Festive Saree",
+    "image": "/static/garments/girls_saree_black_red.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "black",
+    "style": "ethnic"
+  },
+  {
+    "id": 21,
+    "name": "Cream & Navy Blue Zari Border Saree",
+    "image": "/static/garments/girls_saree_cream_navy.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "cream",
+    "style": "ethnic"
+  },
+  {
+    "id": 22,
+    "name": "Designer Black & White Striped Saree",
+    "image": "/static/garments/girls_saree_bw_stripes.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "black",
+    "style": "ethnic"
+  },
+  {
+    "id": 23,
+    "name": "Pastel Pink Soft Banarasi Silk Saree",
+    "image": "/static/garments/girls_saree_pink_banarasi.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "pink",
+    "style": "ethnic"
+  },
+  {
+    "id": 24,
+    "name": "Sage Green Elegant Woven Silk Saree",
+    "image": "/static/garments/girls_saree_sage_green.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "green",
+    "style": "ethnic"
+  },
+  {
+    "id": 25,
+    "name": "Peacock Blue Traditional Soft Silk Saree",
+    "image": "/static/garments/girls_saree_peacock_blue.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "blue",
+    "style": "ethnic"
+  },
+  {
+    "id": 26,
+    "name": "Graceful Off-White Saree with Teal Zari",
+    "image": "/static/garments/girls_saree_offwhite_teal.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "off-white",
+    "style": "ethnic"
+  },
+  {
+    "id": 27,
+    "name": "Lime Green Designer Georgette Saree",
+    "image": "/static/garments/girls_saree_lime_georgette.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "lime",
+    "style": "ethnic"
+  },
+  {
+    "id": 28,
+    "name": "Kerala Traditional Golden Kasavu Saree",
+    "image": "/static/garments/girls_saree_kerala_kasavu.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "gold",
+    "style": "ethnic"
+  },
+  {
+    "id": 29,
+    "name": "Temple Border Pure White & Crimson Saree",
+    "image": "/static/garments/girls_saree_white_red_temple.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "white",
+    "style": "ethnic"
+  },
+  {
+    "id": 30,
+    "name": "Kasavu Festival Ivory & Gold Zari Saree",
+    "image": "/static/garments/girls_saree_onam_gold.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Saree",
+    "type": "full",
+    "color": "ivory",
+    "style": "ethnic"
+  },
+  {
+    "id": 31,
+    "name": "Butter Yellow Embroidered Salwar Suit",
+    "image": "/static/garments/girls_chudi_butter_yellow.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "yellow",
+    "style": "ethnic"
+  },
+  {
+    "id": 32,
+    "name": "Butter Yellow Kurti & Palazzo Co-ord Set",
+    "image": "/static/garments/girls_coord_yellow_kurti_palazzo.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "yellow",
+    "style": "ethnic"
+  },
+  {
+    "id": 33,
+    "name": "Lavender Zari Embroidered Chudithar Set",
+    "image": "/static/garments/girls_chudi_lavender_embroidered.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "lavender",
+    "style": "ethnic"
+  },
+  {
+    "id": 34,
+    "name": "Pink Anarkali Suit with Organza Dupatta",
+    "image": "/static/garments/girls_anarkali_pink_organza.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "pink",
+    "style": "ethnic"
+  },
+  {
+    "id": 35,
+    "name": "Sky Blue Frock & Flared Sharara Set",
+    "image": "/static/garments/girls_sharara_sky_blue.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "sky blue",
+    "style": "ethnic"
+  },
+  {
+    "id": 36,
+    "name": "Tiered Ethnic Sharara Kurta Set with Gold Stripe",
+    "image": "/static/garments/girls_sharara_tiered_gold.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "gold",
+    "style": "ethnic"
+  },
+  {
+    "id": 37,
+    "name": "Dusty Rose Sequin Kurti & Palazzo Set",
+    "image": "/static/garments/girls_kurti_dusty_rose.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "rose",
+    "style": "ethnic"
+  },
+  {
+    "id": 38,
+    "name": "Black Bell Sleeve 3-Piece Festive Set",
+    "image": "/static/garments/girls_ethnic_black_bell_set.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Chudithar",
+    "type": "full",
+    "color": "black",
+    "style": "ethnic"
+  },
+  {
+    "id": 39,
+    "name": "Wine Red Satin A-Line Evening Gown",
+    "image": "/static/garments/girls_gown_wine_red.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "wine red",
+    "style": "casual"
+  },
+  {
+    "id": 40,
+    "name": "Classic Brown Buttoned Fit-and-Flare Frock",
+    "image": "/static/garments/girls_frock_brown_button.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "brown",
+    "style": "casual"
+  },
+  {
+    "id": 41,
+    "name": "Maroon & Navy Festive Traditional Half Saree",
+    "image": "/static/garments/girls_half_saree_maroon_navy.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "maroon",
+    "style": "casual"
+  },
+  {
+    "id": 42,
+    "name": "Pink Top & Flared White Skirt Ethnic Set",
+    "image": "/static/garments/girls_top_skirt_pink_white.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "pink",
+    "style": "casual"
+  },
+  {
+    "id": 43,
+    "name": "Vintage White Contrast Trim Sailor Dress",
+    "image": "/static/garments/girls_dress_white_sailor.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "white",
+    "style": "casual"
+  },
+  {
+    "id": 44,
+    "name": "Navy Blue Floral Embroidered Babydoll Dress",
+    "image": "/static/garments/girls_dress_navy_vintage_floral.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "navy",
+    "style": "casual"
+  },
+  {
+    "id": 45,
+    "name": "Pastel Yellow Puff Sleeve Wrap Mini Dress",
+    "image": "/static/garments/girls_dress_yellow_wrap.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "yellow",
+    "style": "casual"
+  },
+  {
+    "id": 46,
+    "name": "Retro Denim Button-Down Flare Midi Dress",
+    "image": "/static/garments/girls_dress_denim_midi.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "denim blue",
+    "style": "casual"
+  },
+  {
+    "id": 47,
+    "name": "Ivory Floral Fairytale Tiered Gown",
+    "image": "/static/garments/girls_dress_floral_fairytale.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "ivory",
+    "style": "casual"
+  },
+  {
+    "id": 48,
+    "name": "Black Floral Long Sleeve A-Line Dress",
+    "image": "/static/garments/girls_dress_elegant_floral.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "black",
+    "style": "casual"
+  },
+  {
+    "id": 49,
+    "name": "Black Cap Sleeve Top & Wide Blue Jeans Set",
+    "image": "/static/garments/girls_combo_black_top_blue_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "black",
+    "style": "casual"
+  },
+  {
+    "id": 50,
+    "name": "Navy Waistcoat & Baggy Denim Outfit Set",
+    "image": "/static/garments/girls_combo_navy_vest_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "navy",
+    "style": "casual"
+  },
+  {
+    "id": 51,
+    "name": "Black Collar Polo & Flared Denim Set",
+    "image": "/static/garments/girls_combo_polo_blue_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "black",
+    "style": "casual"
+  },
+  {
+    "id": 52,
+    "name": "Pink Floral Peplum Top & Denim Jeans Set",
+    "image": "/static/garments/girls_combo_pink_peplum_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "pink",
+    "style": "casual"
+  },
+  {
+    "id": 53,
+    "name": "Plum Ruched Tunic & Straight Denim Set",
+    "image": "/static/garments/girls_combo_plum_tunic_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "plum",
+    "style": "casual"
+  },
+  {
+    "id": 54,
+    "name": "Pink Polo Top & Baggy Light Jeans Set",
+    "image": "/static/garments/girls_combo_pink_top_baggy_jeans.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "pink",
+    "style": "casual"
+  },
+  {
+    "id": 55,
+    "name": "Black Floral Top & High-Rise Denim Set",
+    "image": "/static/garments/girls_combo_trendy_college_girl.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Top & Skirt",
+    "type": "full",
+    "color": "black",
+    "style": "casual"
+  },
+  {
+    "id": 56,
+    "name": "Maroon Polo Crop Top with Ribbon Bow",
+    "image": "/static/garments/girls_top_maroon_bow.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "maroon",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 57,
+    "name": "Aesthetic Chocolate Brown Peplum Top",
+    "image": "/static/garments/girls_top_western_brown.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "brown",
+    "style": "chic",
+    "default_bottom_id": 10
+  },
+  {
+    "id": 58,
+    "name": "Maroon Floral Bell Sleeve Flared Top",
+    "image": "/static/garments/girls_top_maroon_bell_sleeve.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "maroon",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 59,
+    "name": "Cute Pink Floral Ruffle Summer Top",
+    "image": "/static/garments/girls_top_pink_floral_summer.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "pink",
+    "style": "chic",
+    "default_bottom_id": 5
+  },
+  {
+    "id": 60,
+    "name": "Pastel Yellow Ribbed Bell Sleeve Top",
+    "image": "/static/garments/girls_top_yellow_bell_ribbed.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "yellow",
+    "style": "chic",
+    "default_bottom_id": 5
+  },
+  {
+    "id": 61,
+    "name": "Ivory Lace Mock Neck Long Sleeve Top",
+    "image": "/static/garments/girls_top_white_lace_mock.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "white",
+    "style": "chic",
+    "default_bottom_id": 2
+  },
+  {
+    "id": 62,
+    "name": "Butter Yellow Off-Shoulder Ruffle Crop Top",
+    "image": "/static/garments/girls_top_yellow_ruffle_crop.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "yellow",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 63,
+    "name": "Mocha Brown Ribbed Knit Crop Cardigan",
+    "image": "/static/garments/girls_top_brown_knit_cardigan.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "brown",
+    "style": "chic",
+    "default_bottom_id": 10
+  },
+  {
+    "id": 64,
+    "name": "Black Square Neck Lace Sleeve Corset Top",
+    "image": "/static/garments/girls_top_black_lace_square.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "black",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 65,
+    "name": "Wine Red Square Neck Buttoned Long Sleeve Top",
+    "image": "/static/garments/girls_top_red_square_neck.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "wine red",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 66,
+    "name": "Lavender Ribbed Lace Trim Long Sleeve Top",
+    "image": "/static/garments/girls_top_lavender_mock_neck.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "Crop Top",
+    "type": "top",
+    "color": "lavender",
+    "style": "chic",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 67,
+    "name": "Summer Cat Vintage Cream Graphic Tee",
+    "image": "/static/garments/girls_tee_cream_summer_cat.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "cream",
+    "style": "casual",
+    "default_bottom_id": 5
+  },
+  {
+    "id": 68,
+    "name": "Lavender Daisy Floral Oversized Graphic Tee",
+    "image": "/static/garments/girls_tee_lavender_floral.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "lavender",
+    "style": "casual",
+    "default_bottom_id": 1
+  },
+  {
+    "id": 69,
+    "name": "Dusty Rose New York Relaxed Fit Tee",
+    "image": "/static/garments/girls_tee_dusty_pink_oversized.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "pink",
+    "style": "casual",
+    "default_bottom_id": 5
+  },
+  {
+    "id": 70,
+    "name": "White & Black Star Raglan Baby Tee",
+    "image": "/static/garments/girls_tee_star_baseball.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "black",
+    "style": "casual",
+    "default_bottom_id": 7
+  },
+  {
+    "id": 71,
+    "name": "Chocolate Brown Hibiscus Tropical Baby Tee",
+    "image": "/static/garments/girls_tee_hibiscus_brown.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "brown",
+    "style": "casual",
+    "default_bottom_id": 10
+  },
+  {
+    "id": 72,
+    "name": "Pink Botanical Roses Oversized Graphic Tee",
+    "image": "/static/garments/girls_tee_pink_roses.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "girls",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "pink",
+    "style": "casual",
+    "default_bottom_id": 5
+  },
+  {
+    "id": 73,
+    "name": "Tan & Brown Plaid Flannel Casual Shirt",
+    "image": "/static/garments/boys_shirt_jogal_plaid.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "brown",
+    "style": "formal",
+    "default_bottom_id": 13
+  },
+  {
+    "id": 74,
+    "name": "Olive Green Relaxed Linen Button-Down Shirt",
+    "image": "/static/garments/boys_shirt_olive_green_linen.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "olive green",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 75,
+    "name": "Deep Maroon Smart Casual Rolled Sleeve Shirt",
+    "image": "/static/garments/boys_shirt_maroon_smart_casual.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "maroon",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 76,
+    "name": "Pastel Yellow Old-Money Aesthetic Linen Shirt",
+    "image": "/static/garments/boys_shirt_yellow_linen.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "yellow",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 77,
+    "name": "Pastel Lavender Soft Oxford Button-Down Shirt",
+    "image": "/static/garments/boys_shirt_lavender_button_down.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "lavender",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 78,
+    "name": "Mint Green Tailored Smart Casual Shirt",
+    "image": "/static/garments/boys_shirt_mint_green_formal.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "mint green",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 79,
+    "name": "Warm Amber Brown Corduroy Long Sleeve Shirt",
+    "image": "/static/garments/boys_shirt_amber_brown.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "amber",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 80,
+    "name": "Rich Burgundy Slim Fit Casual Shirt",
+    "image": "/static/garments/boys_shirt_burgundy_casual.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "burgundy",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 81,
+    "name": "Classic Black Checked Slim Fit Cotton Shirt",
+    "image": "/static/garments/boys_shirt_black_checked.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "black",
+    "style": "formal",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 82,
+    "name": "Beige & Navy Vertical Striped Resort Shirt",
+    "image": "/static/garments/boys_shirt_beige_vertical_stripe.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "beige",
+    "style": "formal",
+    "default_bottom_id": 13
+  },
+  {
+    "id": 83,
+    "name": "Crisp White Cotton Linen Mandarin Collar Shirt",
+    "image": "/static/garments/boys_shirt_white_cotton_linen.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "white",
+    "style": "formal",
+    "default_bottom_id": 17
+  },
+  {
+    "id": 84,
+    "name": "White Striped Camp Collar Short Sleeve Shirt",
+    "image": "/static/garments/boys_shirt_white_striped_pocket.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "white",
+    "style": "formal",
+    "default_bottom_id": 16
+  },
+  {
+    "id": 85,
+    "name": "Neutral Botanical Leaf Print Resort Shirt",
+    "image": "/static/garments/boys_shirt_resort_floral_beige.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "beige",
+    "style": "formal",
+    "default_bottom_id": 13
+  },
+  {
+    "id": 86,
+    "name": "Cobalt Blue Floral Hawaiian Vacation Shirt",
+    "image": "/static/garments/boys_shirt_hawaiian_blue_floral.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "blue",
+    "style": "formal",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 87,
+    "name": "Forest Green & Black Striped Resort Shirt",
+    "image": "/static/garments/boys_shirt_striped_green_black.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "green",
+    "style": "formal",
+    "default_bottom_id": 14
+  },
+  {
+    "id": 88,
+    "name": "Black Striped Overshirt & White Tee Layer",
+    "image": "/static/garments/boys_shirt_black_striped_layer.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "Shirt & Pant",
+    "type": "top",
+    "color": "black",
+    "style": "formal",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 89,
+    "name": "Lime Green Streetwear Graphic Oversized Tee",
+    "image": "/static/garments/boys_tee_lime_green_streetwear.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "lime",
+    "style": "casual",
+    "default_bottom_id": 14
+  },
+  {
+    "id": 90,
+    "name": "Royal Purple Streetwear Crown Graphic T-Shirt",
+    "image": "/static/garments/boys_tee_purple_streetwear.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "purple",
+    "style": "casual",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 91,
+    "name": "Heather White NY Yankees Heavyweight Crewneck",
+    "image": "/static/garments/boys_sweatshirt_white_ny.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "white",
+    "style": "casual",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 92,
+    "name": "Camel Brown Fleece Kangaroo Pocket Pullover Hoodie",
+    "image": "/static/garments/boys_hoodie_camel_brown.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "camel",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 93,
+    "name": "Cream Checked Jacquard Knit Long Sleeve Sweater",
+    "image": "/static/garments/boys_sweater_cream_checked.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "cream",
+    "style": "casual",
+    "default_bottom_id": 17
+  },
+  {
+    "id": 94,
+    "name": "Off-White Corduroy Sherpa Lined Trucker Jacket",
+    "image": "/static/garments/boys_jacket_offwhite_sherpa.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "off-white",
+    "style": "casual",
+    "default_bottom_id": 17
+  },
+  {
+    "id": 95,
+    "name": "SK Collection Maroon, White & Black Colorblock Tee",
+    "image": "/static/garments/boys_tee_colorblock_maroon_black.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "colorblock",
+    "style": "casual",
+    "default_bottom_id": 14
+  },
+  {
+    "id": 96,
+    "name": "Tan, White & Black Minimalist Colorblock Tee",
+    "image": "/static/garments/boys_tee_tritone_tan_white.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "tan",
+    "style": "casual",
+    "default_bottom_id": 13
+  },
+  {
+    "id": 97,
+    "name": "Cyan Blue to Black Ombre Gradient T-Shirt",
+    "image": "/static/garments/boys_tee_gradient_cyan_black.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "cyan",
+    "style": "casual",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 98,
+    "name": "Crimson Red & Black Sport Stripe T-Shirt",
+    "image": "/static/garments/boys_tee_contrast_crimson_black.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "crimson",
+    "style": "casual",
+    "default_bottom_id": 14
+  },
+  {
+    "id": 99,
+    "name": "Vintage White & Crimson Contrast Collar Ringer Tee",
+    "image": "/static/garments/boys_tee_ringer_white_red.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "white",
+    "style": "casual",
+    "default_bottom_id": 16
+  },
+  {
+    "id": 100,
+    "name": "Slate Blue Classic Pique Knit Short Sleeve Polo",
+    "image": "/static/garments/boys_polo_slate_blue.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "slate blue",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 101,
+    "name": "Jet Black Minimalist Short Sleeve Pique Polo",
+    "image": "/static/garments/boys_polo_black_classic.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "black",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 102,
+    "name": "Black & White Contrast Raglan Long Sleeve Tee",
+    "image": "/static/garments/boys_tee_baseball_raglan_black.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "black",
+    "style": "casual",
+    "default_bottom_id": 18
+  },
+  {
+    "id": 103,
+    "name": "Burgundy & Navy Thick Stripe Long Sleeve Rugby Shirt",
+    "image": "/static/garments/boys_rugby_burgundy_navy.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "burgundy",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 104,
+    "name": "Ralph Lauren Navy & White Striped Rugby Polo",
+    "image": "/static/garments/boys_rugby_navy_white.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "navy",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 105,
+    "name": "Retro Red & White Horizontal Striped Long Sleeve Tee",
+    "image": "/static/garments/boys_tee_red_white_striped.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "red",
+    "style": "casual",
+    "default_bottom_id": 16
+  },
+  {
+    "id": 106,
+    "name": "Yellow & White Bold Stripe Long Sleeve Rugby Polo",
+    "image": "/static/garments/boys_polo_yellow_white_striped.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "yellow",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 107,
+    "name": "Forest Green & Navy Striped Classic Rugby Polo",
+    "image": "/static/garments/boys_polo_green_navy_striped.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "forest green",
+    "style": "casual",
+    "default_bottom_id": 13
+  },
+  {
+    "id": 108,
+    "name": "Deep Navy Collar Trim Relaxed Cotton Sweatshirt",
+    "image": "/static/garments/boys_sweatshirt_navy_crew.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "navy",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 109,
+    "name": "Pastel Lilac Layered White Collar Sweatshirt",
+    "image": "/static/garments/boys_sweatshirt_lilac_collar.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "lilac",
+    "style": "casual",
+    "default_bottom_id": 15
+  },
+  {
+    "id": 110,
+    "name": "Sky Blue Layered White Collar Sweatshirt",
+    "image": "/static/garments/boys_sweatshirt_skyblue_collar.jpg",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "section": "boys",
+    "category": "T-Shirt",
+    "type": "top",
+    "color": "sky blue",
+    "style": "casual",
+    "default_bottom_id": 15
+  }
+]
